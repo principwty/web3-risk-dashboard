@@ -41,7 +41,7 @@ It also includes an optional Etherscan API connector in `src/etherscan_client.py
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-python src/risk_engine.py data/sample_transactions.csv 0xAlpha
+python src/risk_engine.py data/sample_transactions.csv 0xHighRisk
 python src/generate_charts.py data/sample_transactions.csv 0xHighRisk screenshots
 streamlit run app.py
 ```
