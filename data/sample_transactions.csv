@@ -1,0 +1,19 @@
+tx_hash,timestamp,wallet,wallet_persona,direction,counterparty,asset,amount_usd,counterparty_label,risk_tag,control_note
+0xL001,2026-01-03T09:10:00Z,0xLowRisk,Low-risk exchange user,in,0xEmployerPayroll,USDC,3200,known_source,none,Known payroll-like inflow
+0xL002,2026-01-05T12:30:00Z,0xLowRisk,Low-risk exchange user,out,0xLicensedExchangeA,ETH,1500,licensed_exchange,none,Interaction with identified exchange
+0xL003,2026-01-07T18:20:00Z,0xLowRisk,Low-risk exchange user,out,0xMerchantPay,USDC,240,merchant,none,Low-value merchant payment
+0xL004,2026-01-12T08:45:00Z,0xLowRisk,Low-risk exchange user,in,0xLicensedExchangeA,ETH,980,licensed_exchange,none,Exchange withdrawal
+0xL005,2026-01-18T22:10:00Z,0xLowRisk,Low-risk exchange user,out,0xWalletSavings,ETH,760,self_custody,none,Self-custody movement
+0xM001,2026-01-04T13:40:00Z,0xBridgeHeavy,Bridge-heavy active wallet,in,0xCexBlue,USDC,5000,exchange,none,Fiat on-ramp style inflow
+0xM002,2026-01-06T06:15:00Z,0xBridgeHeavy,Bridge-heavy active wallet,out,0xBridgeOne,USDC,4200,bridge,cross_chain_bridge,Cross-chain bridge transfer
+0xM003,2026-01-08T11:42:00Z,0xBridgeHeavy,Bridge-heavy active wallet,out,0xDexRouter,ETH,2800,dex,defi_router,DeFi router exposure
+0xM004,2026-01-10T16:01:00Z,0xBridgeHeavy,Bridge-heavy active wallet,out,0xUnknown77,ETH,3800,unknown,unknown_counterparty,Unknown address exposure
+0xM005,2026-01-14T04:29:00Z,0xBridgeHeavy,Bridge-heavy active wallet,in,0xBridgeOne,USDC,2600,bridge,cross_chain_bridge,Bridge return flow
+0xM006,2026-01-17T23:31:00Z,0xBridgeHeavy,Bridge-heavy active wallet,out,0xDexRouter,USDC,1700,dex,defi_router,Repeated DeFi router usage
+0xH001,2026-01-05T10:20:00Z,0xHighRisk,High-risk investigation case,out,0xMixerA,ETH,12500,mixer,mixer_exposure,Interaction with mixer-labelled counterparty
+0xH002,2026-01-08T14:10:00Z,0xHighRisk,High-risk investigation case,in,0xCexBlue,ETH,3400,exchange,none,Exchange inflow
+0xH003,2026-01-11T19:01:00Z,0xHighRisk,High-risk investigation case,out,0xBridgeOne,USDC,8600,bridge,cross_chain_bridge,Bridge exposure after high-risk flow
+0xH004,2026-01-18T09:45:00Z,0xHighRisk,High-risk investigation case,out,0xUnknown77,ETH,22000,unknown,high_value_unknown,High-value transfer to unknown counterparty
+0xH005,2026-01-20T21:33:00Z,0xHighRisk,High-risk investigation case,in,0xCexBlue,USDC,4200,exchange,none,Exchange inflow
+0xH006,2026-01-25T11:13:00Z,0xHighRisk,High-risk investigation case,out,0xScamWatch,ETH,1900,scam,scam_exposure,Scam-labelled exposure
+0xH007,2026-01-27T03:04:00Z,0xHighRisk,High-risk investigation case,out,0xSanctionedX,USDT,5300,sanctioned,sanctions_exposure,Sanctions-labelled counterparty exposure
